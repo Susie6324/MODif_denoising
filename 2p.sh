@@ -1,0 +1,17 @@
+python3 solver/mo_train_pp.py \
+    --task motsp \
+    --wandb_logger_name 2_train_film_HD64 \
+    --do_train \
+    --hidden_dim 64 \
+    --learning_rate 0.0002 \
+    --weight_decay 0.0001 \
+    --lr_scheduler cosine-decay \
+    --storage_path storage \
+    --training_split data/2p/train_100_128000.txt \
+    --validation_split data/2p/pic_100.txt \
+    --test_split data/2p/pic_100.txt \
+    --batch_size 16 \
+    --num_epochs 50 \
+    --validation_examples 1 \
+    --inference_schedule cosine \
+    --inference_diffusion_steps 50 \

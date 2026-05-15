@@ -1,0 +1,16 @@
+python3 three/solver/mo_train_p3.py \
+    --task motsp \
+    --wandb_logger_name 3_train \
+    --do_train \
+    --learning_rate 0.0002 \
+    --weight_decay 0.0001 \
+    --lr_scheduler cosine-decay \
+    --storage_path three/storage \
+    --training_split data/3p/train_100_25600.txt \
+    --validation_split data/3p/pic_100.txt \
+    --test_split data/3p/pic_500_32.txt \
+    --batch_size 32 \
+    --num_epochs 50 \
+    --validation_examples 1 \
+    --inference_schedule cosine \
+    --inference_diffusion_steps 50 \

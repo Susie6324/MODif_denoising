@@ -1,0 +1,57 @@
+# Large binary files and archives
+*.tar.gz
+*.deb
+*.tgz
+*.zip
+*.bin
+
+# Model checkpoints and logs
+/storage/
+three/storage/
+output/
+*.ckpt
+*.pt
+*.pth
+
+# Data files (too large for GitHub)
+data/
+*.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Build artifacts
+*.pyc
+__pycache__/
+*.so
+*.egg-info/
+build/
+dist/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude project files
+.claude/memory/
+.claude/settings.local.json
+.claude/skills.json
+.claude/skills.sh
+.claude/SKILLS_README.md
+.claude/项目状态.md
+
+# Shell history files
+.history/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large compressed files
+cc-switch-cli-linux-x64-musl.tar.gz
+CC-Switch-v3.14.1-Linux-x86_64.deb
+LKH-3.0.13.tgz
